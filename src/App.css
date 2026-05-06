@@ -1,0 +1,301 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin: 0 auto;
+  max-width: 1800px;
+  padding: 28px;
+  width: 100%;
+}
+
+.hero-panel,
+.status-panel,
+.warning-panel,
+.sheet-card {
+  background: #ffffff;
+  border: 1px solid #d9e0ea;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(30, 41, 59, 0.08);
+}
+
+.hero-panel {
+  align-items: flex-end;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr auto;
+  padding: 28px;
+  text-align: left;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+.hero-panel h1 {
+  color: #0f172a;
+  font-size: 34px;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+
+.description {
+  color: #475569;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 760px;
+}
+
+.controls {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(240px, 1fr));
+  min-width: min(680px, 100%);
+}
+
+.field {
+  color: #334155;
+  display: grid;
+  font-size: 14px;
+  font-weight: 700;
+  gap: 8px;
+}
+
+.field input {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  color: #0f172a;
+  font: inherit;
+  padding: 10px 12px;
+}
+
+.date-list {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  display: grid;
+  gap: 6px;
+  max-height: 150px;
+  overflow: auto;
+  padding: 8px;
+}
+
+.date-option {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  font-weight: 600;
+  gap: 8px;
+  padding: 7px 8px;
+}
+
+.date-option:hover {
+  border-color: #2563eb;
+}
+
+.date-option input {
+  margin: 0;
+  padding: 0;
+}
+
+.empty-dates {
+  color: #64748b;
+  font-weight: 600;
+  padding: 6px 4px;
+}
+
+.date-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.date-actions button {
+  flex: 1;
+  font-size: 13px;
+  padding: 7px 10px;
+}
+
+.status-panel {
+  align-items: center;
+  color: #475569;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  padding: 16px 20px;
+  text-align: left;
+}
+
+.status-panel .label {
+  color: #64748b;
+  display: block;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.status-panel strong {
+  color: #0f172a;
+}
+
+.error {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.warning-panel {
+  background: #fff7ed;
+  border-color: #fed7aa;
+  color: #9a3412;
+  line-height: 1.6;
+  padding: 14px 18px;
+  text-align: left;
+}
+
+.sheet-card {
+  overflow: hidden;
+  min-width: 0;
+}
+
+.sheet-toolbar {
+  align-items: center;
+  border-bottom: 1px solid #d9e0ea;
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.tabs,
+.copy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  color: #0f172a;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 9px 14px;
+}
+
+button:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+button.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.copy-actions button {
+  background: #f8fafc;
+}
+
+.table-wrap {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  margin: 18px;
+  overflow: auto;
+  padding: 0;
+  scrollbar-gutter: stable both-edges;
+}
+
+.monitor-table {
+  border-collapse: collapse;
+  color: #111827;
+  font-size: 13px;
+  min-width: max-content;
+  table-layout: auto;
+  user-select: none;
+  width: max-content;
+}
+
+.monitor-table td {
+  background: #ffffff;
+  border: 1px solid #9ca3af;
+  height: 32px;
+  min-width: 118px;
+  padding: 5px 8px;
+  text-align: center;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.monitor-table td:first-child {
+  box-shadow: 2px 0 0 rgba(148, 163, 184, 0.35);
+  left: 0;
+  min-width: 120px;
+  position: sticky;
+  z-index: 2;
+}
+
+.monitor-table .corner,
+.monitor-table .app-header,
+.monitor-table .row-header,
+.monitor-table .metric-header,
+.monitor-table .scope-row {
+  font-weight: 700;
+}
+
+.monitor-table .app-header {
+  background: #eaf2ff;
+  min-width: 128px;
+}
+
+.monitor-table .metric-header,
+.monitor-table .row-header {
+  background: #f8fafc;
+}
+
+.monitor-table .scope-row {
+  background: #fff7ed;
+  color: #7c2d12;
+}
+
+.monitor-table .date-cell {
+  background: #f8fafc;
+  font-weight: 700;
+  z-index: 3;
+}
+
+.monitor-table .selected {
+  background: #dbeafe;
+  outline: 2px solid #2563eb;
+  outline-offset: -2px;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .hero-panel,
+  .status-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .controls {
+    grid-template-columns: 1fr;
+    min-width: 0;
+  }
+
+  .sheet-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
